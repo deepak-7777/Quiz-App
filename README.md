@@ -12,7 +12,7 @@ This Quiz App is a simple and interactive application designed for users to test
 * Each quiz contains multiple questions with objective answers.
 
 ### ⏱️ Real-Time Answer Selection
-
+ 
 * Users can select answers instantly during the quiz.
 * The app ensures a smooth and responsive quiz experience.
 
